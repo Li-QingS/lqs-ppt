@@ -1,0 +1,4 @@
+interface:
+  display_name: "通信科研 PPT"
+  short_description: "从通信研究材料规划答辩与组会，逐页生成科研图示，核验数据并汇总交付"
+  default_prompt: "使用 $lqs-ppt-communications，根据这次通信研究材料与模板，组织论证、制作演示页并核查技术图示和证据。"

@@ -1,4 +1,39 @@
-# lqs-ppt · 学术科研演示制作
+# lqs-ppt · 通信科研演示分支
+
+本分支新增可独立安装的 [通信科研 PPT](skills/lqs-ppt-communications/SKILL.md)，调用名为 `$lqs-ppt-communications`。原有的跨学科 `$lqs-ppt` 保留在原目录，两个技能可并存。通信版适用于论文精读、开题答辩、组会复盘和技术评审，涵盖信号、链路、协议、网络、光通信与实测系统。
+
+## 安装通信版
+
+将下面一行发给 Codex，分支名和路径都要保留。
+
+```text
+使用 $skill-installer 安装 https://github.com/Li-QingS/lqs-ppt/tree/communications-imagegen/skills/lqs-ppt-communications
+```
+
+也可从该分支复制完整的 `skills/lqs-ppt-communications` 目录到客户端技能目录。安装后按客户端提示重新加载。
+
+## 示例
+
+```text
+使用 $lqs-ppt-communications，阅读我上传的光通信论文和实验记录，先整理组会汇报的主张、图号和实验条件，暂不出图。
+```
+
+```text
+使用 $lqs-ppt-communications，根据报告做一套中文开题答辩正文，借鉴参考 PDF 的图文布局，沿用学校模板配色。用 ImageGen 逐页生成概念页，原始测量图保持原样，检查后交付 PNG、PDF 和 ZIP。
+```
+
+```text
+使用 $lqs-ppt-communications，只生成协议超时重传的独立时序图，透明底。保留发送、确认、超时与重传的因果顺序。
+```
+
+- [叙事和版式选择](skills/lqs-ppt-communications/references/storyboard.md)说明如何把场景、机理、证据和结论连起来。
+- [通信图解核查](skills/lqs-ppt-communications/references/communications.md)覆盖技术图、指标口径和受控对比。
+- [逐页制作与修订](skills/lqs-ppt-communications/references/visual-production.md)包含通用提示词与跨方向示例。出图使用宿主提供的能力。
+- [资料定位和交付](skills/lqs-ppt-communications/references/delivery.md)包含脚本命令、清单示例、可选依赖与验收步骤。脚本可在本地定位 DOCX、PPTX 和 PDF 内容，并将已选整页 PNG 按清单封装为带书签的 PDF 和 ZIP。图像版与原生可编辑 PPTX 分开交付。
+
+---
+
+## 原版 lqs-ppt · 学术科研演示制作
 
 通用的学术汇报工作流，适用于不同学科、报告语言和研究方法。支持框架讨论、页面文案、整页图片、独立科研配图、局部修改与可编辑演示稿。
 
